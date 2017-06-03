@@ -1,5 +1,5 @@
 # Genome
-## characteristics
+## Characteristics
 * Сопротивляемость
 * Скорость обмена в-в
 * Скорость роста
